@@ -1,10 +1,15 @@
 {
-  "version": 1,
+  "version": 2,
   "files": [
     {
       "asset": "vfs.idx",
       "dest": "vfs.idx",
       "sha256": "08e54a45c2b61b1520e314ce0c09836e5574845047f123e78f62abbece214064"
+    },
+    {
+      "asset": "x2.exe",
+      "dest": "x2.exe",
+      "sha256": "2477be1275460e44492f72c6cdbacc806435165a7bf3deec6337620881e51a1e"
     },
     {
       "asset": "data015.chk",
