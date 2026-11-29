@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "asset": "vfs.idx",
+      "dest": "vfs.idx",
+      "sha256": "08e54a45c2b61b1520e314ce0c09836e5574845047f123e78f62abbece214064"
+    },
+    {
+      "asset": "data015.chk",
+      "dest": "vfs_common/data015.chk",
+      "sha256": "94eb9c8baa61823cb7c75d6c52efc749c3154af619665a7d62c20517db6e2413"
+    },
+    {
+      "asset": "data016.chk",
+      "dest": "vfs_common/data016.chk",
+      "sha256": "14f3570fe5d00e8048557891100ea676563254a6bf30371fcc94ea8f8a9c9293"
+    },
+    {
+      "asset": "data018.chk",
+      "dest": "vfs_common/data018.chk",
+      "sha256": "9ca3e25b1dddda067ef6bfd952876283a3822536091b3d4e0b174a9288a00588"
+    },
+	{
+      "asset": "data019.chk",
+      "dest": "vfs_common/data019.chk",
+      "sha256": "32b5652a6c0795aa58fa9050133954903a1c3c9454e1f6082da0ebf4bf580500"
+    },
+	{
+      "asset": "data020.chk",
+      "dest": "vfs_common/data020.chk",
+      "sha256": "92f5ff6cdcb92343053b282dd2106a5ffcbc9f9868a36c782b7b50e6d785c514"
+    },
+	{
+      "asset": "data036.chk",
+      "dest": "vfs_common/data036.chk",
+      "sha256": "faa9f7244723ae4d46dc543bbe769547d99d3933e44c935e48a67143f104e58d"
+    },
+  ]
+}
