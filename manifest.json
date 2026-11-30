@@ -4,12 +4,12 @@
     {
       "asset": "vfs.idx",
       "dest": "vfs.idx",
-      "sha256": "a8b1c4a68db718368a75cfb34815d4d3b6ab7c2258404caaa0943a306d1c11c7"
+      "sha256": "2b06fa4dbb1b503073eebf466226cabca418483531f6d52fcecbfd2d3e223e4b"
     },
     {
       "asset": "x2.exe",
       "dest": "x2.exe",
-      "sha256": "2477be1275460e44492f72c6cdbacc806435165a7bf3deec6337620881e51a1e"
+      "sha256": "56f3658b65a45f5c54bfc3d0617d6b109faede2801f608f42f619cfd09042090"
     },
     {
       "asset": "data015.chk",
