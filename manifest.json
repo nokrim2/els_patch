@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 6,
   "files": [
     {
       "asset": "data015.chk",
@@ -34,7 +34,7 @@
     {
       "asset": "data036.chk",
       "dest": "vfs_common/data036.chk",
-      "sha256": "e096d99805c31f22634360173518966f840226004f04db067cca8e243db910ae"
+      "sha256": "cba5196155b5a9fa622b2858dacda4b9e45099c29dcc0281a5c0345a10c6de42"
     },
     {
       "asset": "data107.chk",
@@ -64,12 +64,12 @@
     {
       "asset": "vfs.idx",
       "dest": "vfs.idx",
-      "sha256": "10c03c37cef3e29d9fc9951b3ab4e2b98c2a62f14a1c67fb6d9fbd687832f335"
+      "sha256": "c8eea27366e193276ed12f0d7b224109f54c864c6964fe842c7ec48a68f8145e"
     },
     {
       "asset": "x2.exe",
       "dest": "x2.exe",
-      "sha256": "3faaf0d228eaeba4c48c969a75e889a9e43bde163bb9f74bc346ffca02b81b2f"
+      "sha256": "1e7908995cf42240cf32fc2a8503d1bbb7400b678bb2d1665a464fccb36b55ee"
     }
   ]
 }
