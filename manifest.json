@@ -1,10 +1,10 @@
 {
-  "version": 8,
+  "version": 10,
   "files": [
     {
       "asset": "vfs.idx",
       "dest": "vfs.idx",
-      "sha256": "eedea7fa18813f960e6d489c73923831449773a352312148ac56af2b4655cbeb"
+      "sha256": "EEDEA7FA18813F960E6D489C73923831449773A352312148AC56AF2B4655CBEB"
     },
     {
       "asset": "x2.exe",
@@ -44,7 +44,7 @@
 	{
       "asset": "data036.chk",
       "dest": "vfs_common/data036.chk",
-      "sha256": "181cb0e5492c87a7aa0d870accbc79dff50c25782486e399f489ed5515d4b7d4"
+      "sha256": "181CB0E5492C87A7AA0D870ACCBC79DFF50C25782486E399F489ED5515D4B7D4"
     },
 	{
       "asset": "data107.chk",
